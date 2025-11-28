@@ -1,0 +1,60 @@
+import React from "react";
+import "./App.css";
+
+export default function App() {
+  return (
+    <div id="root">
+      {/* Navbar */}
+      <nav>
+        <h1>My Brand</h1>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#buy">Buy</a></li>
+        </ul>
+      </nav>
+
+      {/* Hero Section */}
+      <section className="hero">
+        <h2>Welcome to My Brand</h2>
+        <p>
+          Premium products with a bold, elegant maroon style.
+          Quality you can feel, style you can see.
+        </p>
+        <button
+          onClick={() => document.getElementById("buy").scrollIntoView({ behavior: "smooth" })}
+        >
+          Shop Now
+        </button>
+      </section>
+
+      {/* About Us */}
+      <section id="about">
+        <h3>About Us</h3>
+        <p>
+          Our brand blends elegance and durability. Every product is crafted with care,
+          ensuring a timeless look and unmatched quality for our customers.
+        </p>
+      </section>
+
+      {/* Buy Section */}
+      <section id="buy">
+        <h3>Buy Our Products</h3>
+        <div className="products">
+          {[1, 2, 3].map((item) => (
+            <div key={item} className="product-card">
+              <img alt={`Product ${item}`} />
+              <h4>Product {item}</h4>
+              <p>$99.00</p>
+              <button>Buy Now</button>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer>
+        &copy; {new Date().getFullYear()} My Brand. All rights reserved.
+      </footer>
+    </div>
+  );
+}
