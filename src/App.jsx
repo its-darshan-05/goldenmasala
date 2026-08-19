@@ -409,13 +409,13 @@ export default function App() {
                   {[
                     {
                       name: "KULAMBU MASALA 500g",
-                      price: 190,
+                      price: 200,
                       img: MASALA500,
                       desc: "Rich aromatic blend for authentic curries.",
                     },
                     {
                       name: "KULAMBU MASALA 200g",
-                      price: 100,
+                      price: 85,
                       img: MASALA200,
                       desc: "Perfectly balanced spice mix for daily cooking.",
                     },
@@ -427,7 +427,7 @@ export default function App() {
                     },
                     {
                       name: "CHICKEN MASALA 200g",
-                      price: 120,
+                      price: 110,
                       img: CH_MASALA200,
                       desc: "Handpicked spices for perfect taste in smaller packs.",
                     },
